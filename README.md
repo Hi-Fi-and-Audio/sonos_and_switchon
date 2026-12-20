@@ -8,3 +8,5 @@ The URL is hard-coded to `BBC Radio 3`.
 When the playing has started the program pings the player on its discovered IP to determine if it is running or has been switched-off.
 
 It is assumed that the program will write log files to `/var/log/sonos_and_switchon` these are limited to 1MB max size and roll over with 1 backup.
+
+Coded with assistance from Gemini
