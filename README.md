@@ -1,5 +1,5 @@
 # sonos_and_switchon
-A Python program which detects and Sonos player coming on-line and then sets it to play a URL
+A Python program which detects a Sonos player coming on-line and then sets it to play a URL
 
 This program uses SSDP to discover the Sonos zone-player and the Soco library to control it, a Connect Gen 1.  By using SSDP the program does not need to know the IP address of the player only its name which is hard-coded to `Office`.
 
