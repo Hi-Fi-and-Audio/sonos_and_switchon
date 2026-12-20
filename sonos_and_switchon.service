@@ -1,0 +1,18 @@
+[Unit]
+Description=Sonos and Switchon
+After=network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=60
+StartLimitBurst=5
+
+[Service]
+Type=simple
+User=paul
+WorkingDirectory=/home/paul
+ExecStart=/usr/bin/python3 -u /usr/local/bin/sonos_and_switchon.py
+Restart=always
+RestartSec=5
+Environment="PYTHONUSERBASE=/home/paul/.local"
+
+[Install]
+WantedBy=multi-user.target
